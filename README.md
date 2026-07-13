@@ -42,6 +42,22 @@ This application was developed to simulate a real-world booking workflow and to 
 
 ---
 
+## Application Preview
+
+![image.png](client/src/assets/Images/image.png)
+
+![Screenshot 2026-07-13 225739.png](client/src/assets/Images/Screenshot%202026-07-13%20225739.png)
+
+![Screenshot 2026-07-13 225759.png](client/src/assets/Images/Screenshot%202026-07-13%20225759.png)
+
+![Screenshot 2026-07-13 230100.png](client/src/assets/Images/Screenshot%202026-07-13%20230100.png)
+
+![Screenshot 2026-07-13 230132.png](client/src/assets/Images/Screenshot%202026-07-13%20230132.png)
+
+---
+
+
+
 ## Learning Outcomes
 
 - Designed RESTful APIs for a real-world booking use case
