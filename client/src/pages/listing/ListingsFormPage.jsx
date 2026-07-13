@@ -47,7 +47,7 @@ export default function ListingFormPage(){
     async function handleSaveListing(e) {
         e.preventDefault();
         const listingData = {
-          title, city, address, type, rooms, images, description,perks,
+          title, city, address, type, rooms, images, description, perks,
             checkIn, checkOut, maxGuests, price
         };
       
@@ -71,51 +71,51 @@ export default function ListingFormPage(){
 
     return (
                 <div className="m-4 p-4 border rounded-md max-w-screen-md">
-                    <h1 className="text-2xl font-semibold pb-4 border-b">{ id ? "Rediger Opslag" : "Opret Opslag"}</h1>
+                    <h1 className="text-2xl font-semibold pb-4 border-b">{ id ? "Edit Listing" : "Create Listing"}</h1>
                     <form onSubmit={handleSaveListing}>
-                        <label className="font-semibold inline-block mt-4 mb-2">Titel</label>
-                        <input type="text" value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Giv en kort titel"/>
-                        <label className="font-semibold inline-block my-2">By</label>
-                        <input type="text" value={city} onChange={(e) => setCity(e.target.value)} placeholder="Navn på by"/>
-                        <label className="font-semibold inline-block my-2">Addresse</label>
+                        <label className="font-semibold inline-block mt-4 mb-2">Title</label>
+                        <input type="text" value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Title, for example: My lovely apt"/>
+                        <label className="font-semibold inline-block my-2">City</label>
+                        <input type="text" value={city} onChange={(e) => setCity(e.target.value)} placeholder="City name"/>
+                        <label className="font-semibold inline-block my-2">Address</label>
                         <input type="text" value={address} onChange={(e) => setAddress(e.target.value)} placeholder="Address"/>
-                        <label className="font-semibold inline-block my-2">Boligtype</label>
+                        <label className="font-semibold inline-block my-2">Property Type</label>
                         <select value={type} onChange={(e) => setType(e.target.value)}>
-                          <option value="">Vælg boligtype</option>
-                          <option value="Værelse">Værelse</option>
-                          <option value="Lejlighed">Lejlighed</option>
-                          <option value="Gæstehus">Gæstehus</option>
-                          <option value="Minihus">Minihus</option>
+                          <option value="">Select property type</option>
+                          <option value="Room">Room</option>
+                          <option value="Apartment">Apartment</option>
+                          <option value="Guesthouse">Guesthouse</option>
+                          <option value="Tiny House">Tiny House</option>
                         </select>
-                        <label className="font-semibold inline-block my-2">Billeder</label>
+                        <label className="font-semibold inline-block my-2">Photos</label>
                         <ImageUploader images={images} onChange={setImages} />
-                        <label className="font-semibold inline-block my-2">Beskrivelse</label>
-                        <textarea type="text" value={description} onChange={(e) => setDescription(e.target.value)}  placeholder="Giv en beskrivelse af din bolig"/>
-                        <label className="font-semibold inline-block my-2">Fordele</label>
+                        <label className="font-semibold inline-block my-2">Description</label>
+                        <textarea type="text" value={description} onChange={(e) => setDescription(e.target.value)}  placeholder="Description of the place"/>
+                        <label className="font-semibold inline-block my-2">Perks</label>
                         <Perks selected={perks} onChange={setPerks}></Perks>
                         <div className="grid gap-2 grid-cols-4 md-grid-cols-6 my-4">
                             <div>
-                                <label className="font-semibold mb-2 inline-block">Indtjekning</label>
+                                <label className="font-semibold mb-2 inline-block">Check-in</label>
                                 <input type="time" value={checkIn} onChange={(e) => setCheckIn(e.target.value)} placeholder="14:00"/>
                             </div>
                             <div>
-                                <label className="font-semibold mb-2 inline-block">Udtjekning</label>
-                                <input type="time" value={checkOut} onChange={(e) => setCheckOut(e.target.value)} placeholder="11"/>
+                                <label className="font-semibold mb-2 inline-block">Check-out</label>
+                                <input type="time" value={checkOut} onChange={(e) => setCheckOut(e.target.value)} placeholder="11:00"/>
                             </div>
                             <div>
-                                <label className="font-semibold mb-2 inline-block">Max gæster</label>
+                                <label className="font-semibold mb-2 inline-block">Max guests</label>
                                 <input type="number" value={maxGuests} onChange={(e) => setMaxGuests(e.target.value)}/>
                             </div>
                             <div>
-                                <label className="font-semibold mb-2 inline-block">Price pr. nat</label>
+                                <label className="font-semibold mb-2 inline-block">Price per night</label>
                                 <input type="number" value={price} onChange={(e) => setPrice(e.target.value)}/>
                             </div>
                             <div>
-                                <label className="font-semibold mb-2 inline-block">Antal rum</label>
+                                <label className="font-semibold mb-2 inline-block">Rooms</label>
                                 <input type="number" value={rooms} onChange={(e) => setRooms(e.target.value)}/>
                             </div>
                         </div>
-                        <button className="primary my-4">{id ? "Gem" : "Tilføj"}</button>
+                        <button className="primary my-4">{id ? "Save" : "Add listing"}</button>
                     </form>
                 </div>
     )

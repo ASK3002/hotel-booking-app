@@ -37,19 +37,19 @@ export default function BookingWidget({listing}){
     return (
         <div className="bg-white border p-4 mt-10 rounded-md shadow-lg max-w-md">
             <div>
-                <span className="font-semibold text-lg">{listing.price} DKK</span> nat
+                <span className="font-semibold text-lg">₹{listing.price}</span> / night
             </div>
             <div className="border rounded-md mt-2">
                 <div className="flex">
                     <div className="py-3 px-4">
-                        <label className="text-xs">INDTJEKNING</label>
+                        <label className="text-xs">CHECK-IN</label>
                         <input type="date"
                             value={checkIn}
                             onChange={e => setCheckIn(e.target.value)}
                             />
                     </div>
                     <div className="py-3 px-4 border-l">
-                        <label className="text-xs">UDTJEKNING</label>
+                        <label className="text-xs">CHECK-OUT</label>
                         <input type="date" 
                             value={checkOut}
                             onChange={e => setCheckOut(e.target.value)}
@@ -57,7 +57,7 @@ export default function BookingWidget({listing}){
                     </div>
                 </div>
                 <div className="py-3 px-4 border-t">
-                <label className="text-xs">GÆSTER</label>
+                <label className="text-xs">GUESTS</label>
                 <input type="number"
                         value={numberOfGuests}
                         onChange={e => setNumbeOfGuests(e.target.value)}
@@ -67,12 +67,12 @@ export default function BookingWidget({listing}){
                 </div>
                 {numberOfNights > 0 && (
                     <div className="py-3 px-4 border-t">
-                        <label className="text-xs">FULDE NAVN</label>
+                        <label className="text-xs">FULL NAME</label>
                         <input type="text"
                             value={name}
                             onChange={e => setName(e.target.value)}                        
                             />
-                        <label className="text-xs">TELEFONNUMMER</label>
+                        <label className="text-xs">PHONE NUMBER</label>
                         <input type="tel"
                             value={phone}
                             onChange={e => setPhone(e.target.value)}
@@ -80,13 +80,13 @@ export default function BookingWidget({listing}){
                     </div>
                 ) }
             </div>
-            <button onClick={handleBook} className="bg-primary w-full mt-4 py-2 rounded-md">
-                Reserver
+            <button onClick={handleBook} className="bg-primary text-white w-full mt-4 py-2 rounded-md">
+                Book now
             </button>
             {checkIn && checkOut && (
                 <div className="flex justify-between my-2">
-                    <p className="underline">{listing.price} DKK x {numberOfNights} {numberOfNights > 1 ? "nætter" : "nat"}</p>
-                    <p>{numberOfNights * listing.price} DKK</p>
+                    <p className="underline">₹{listing.price} x {numberOfNights} {numberOfNights > 1 ? "nights" : "night"}</p>
+                    <p>₹{numberOfNights * listing.price}</p>
                 </div>
                 )}
         </div>

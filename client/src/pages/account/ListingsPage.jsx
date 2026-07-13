@@ -20,7 +20,7 @@ export default function ListingsPage(){
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6">
                                 <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v6m3-3H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
                             </svg>
-                            <p>Opret Nyt Opslag</p>
+                            <p>Create new listing</p>
                         </Link>
                     </li>
                 </ul>
@@ -33,7 +33,7 @@ export default function ListingsPage(){
                             <ListingImg listing={listing} />
                         </div>
                         <div className="flex flex-col p-4 grow">
-                            <h2 className="text-xl font-semibold">{listing.type} i {listing.city}</h2>
+                            <h2 className="text-xl font-semibold">{listing.type} in {listing.city}</h2>
                             <p className="text-sm overflow-hidden overflow-ellipsis">{listing.description}</p>
                         </div>
                     </Link>
@@ -41,5 +41,4 @@ export default function ListingsPage(){
                 </div>
             </div>
     )
-
 }

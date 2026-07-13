@@ -27,8 +27,8 @@ export default function BookingsPage(){
                             <h2 className="text-lg font-semibold">{booking.listing.title}</h2>
                             <BookingDates booking={booking} className="my-2 text-sm" ></BookingDates>
                             <div className="text-sm">
-                                {differenceInCalendarDays(new Date(booking.checkOut), new Date(booking.checkIn))} Nætter
-                                | Total: DKK {booking.price}
+                                {differenceInCalendarDays(new Date(booking.checkOut), new Date(booking.checkIn))} nights
+                                | Total price: ₹{booking.price}
                             </div>
                         </div>
                     </Link>

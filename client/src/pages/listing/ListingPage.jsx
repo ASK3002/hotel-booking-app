@@ -31,20 +31,20 @@ export default function ListingPage(){
                         <div className="mt-4 flex justify-between gap-4">
                             <div className="w-full">
                             <div className="rounded-md py-4 border-b ">
-                                    <h2 className="font-semibold text-xl py-2">Om dette sted</h2>
+                                    <h2 className="font-semibold text-xl py-2">About this place</h2>
                                     {listing.description}
                                 </div>
                                 <div className="rounded-md py-4 border-b">
-                                    <h2 className="font-semibold text-xl py-2">Det skal du vide</h2>
+                                    <h2 className="font-semibold text-xl py-2">Things to know</h2>
                                         <div className="grid grid-cols-3">
-                                            <div> Indtjekning: <br /> {listing.checkIn}</div>
-                                            <div> Udtjekning:<br /> {listing.checkOut}</div>
-                                            <div> Max gæster:<br /> {listing.maxGuests}
+                                            <div> Check-in: <br /> {listing.checkIn}</div>
+                                            <div> Check-out:<br /> {listing.checkOut}</div>
+                                            <div> Max guests:<br /> {listing.maxGuests}
                                         </div>
                                     </div>
                                 </div>
                                 <div className="rounded-md py-4 border-b">
-                                    <h2 className="font-semibold text-xl py-2">Det tilbyder denne bolig</h2>
+                                    <h2 className="font-semibold text-xl py-2">What this place offers</h2>
                                     <div className="flex gap-2">
                                         {listing.perks.map((perk) => (
                                             <div key={perk} className="border p-2 bg-primary text-white">

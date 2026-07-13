@@ -20,10 +20,10 @@ export default function IndexPage(){
                         )}
                     </div>
                     <div className="p-3">
-                        <h3 className="font-bold text-sm">{listing.type} i {listing.city}</h3>
+                        <h3 className="font-bold text-sm">{listing.type} in {listing.city}</h3>
                         <h2 className="text-sm truncate text-gray-500">{listing.title}</h2>
                         <div className="mt-1">
-                            <span className="font-bold">{listing.price} DKK</span> per  nat
+                            <span className="font-bold">₹{listing.price}</span> per night
                         </div>
                     </div>
                 </Link>
